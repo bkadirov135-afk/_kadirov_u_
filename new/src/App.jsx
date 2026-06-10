@@ -79,7 +79,7 @@ function APP() {
 
                 <h1 className="old">       {user.old}so'm</h1>
 
-                <h1 > {user.ism}</h1>git config --global user.email "emailingiz@gmail.com"
+               
 
                 {/* <h1>⭐{user.bal}</h1> */}
                 <button className="fff">Sotib olish</button>
